@@ -1,0 +1,23 @@
+node_modules/
+.cache/
+.snap/
+.env
+dist/
+build/# dependencies
+node_modules/
+
+# system/cache files
+.cache/
+.snap/
+
+# environment variables
+.env
+
+# build folders
+dist/
+build/
+
+# logs
+*.log
+
+
